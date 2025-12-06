@@ -1,0 +1,289 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body{
+	font-family: 'Microsoft YaHei', 'PingFang SC',sans-serif;
+	line-height: 1.6;
+	color: #333;
+	background-color: #f8f9fa;
+}
+.container{
+	max-width: 1200px;
+	margin 0 auto;
+	padding:0 20px;
+}
+.navbar{
+	background-color:#2c3e50;
+	color:white;
+	padding: 1rem 0;
+	position: fixed;
+	top: 0;
+	width: 100%;
+	z-index: 1000;
+	box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.navbar .container{
+	display: flex;
+	justify-content: space-betweeen;
+	align-items:center;
+}
+.logo {
+	font-size: 1.5rem;
+	font-weight: bold;
+}
+.nav-links{
+	display:flex;
+	list-style:none;
+}
+.nav-links li{
+	margin-left: 2rem;
+}
+.nav-links a{
+	color:white;
+	text-decoration:none;
+	font-size: 1rem;
+	transition:color 0.3s;
+}
+.nav-links a:hover {
+	color: #3498db;
+}
+.hero {
+	height: 100vh;
+	background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+	            url("https://picsum.photos/seed/zhaoan-hero/1920/1080") center/cover no-repeat;
+	display: flex;
+	align-items: center;
+	color:white;
+	margin-top: -60px;
+	padding-top: 60px;
+}
+.hero-content h2 {
+	font-size: 3rem;
+	margin-:bottom: 1rem;
+}
+.hero-content p{
+	font-size: 1.5rem;
+}
+.overview, .attractions, .food, .calligraphy, .plum{
+	padding: 4rem 0;
+}
+.section-title{
+	text-align:center;
+	font-size:2.5rem;
+	margin-bottom: 2rem;
+	color: #2c3e50;
+	position: relative;
+}
+.section-title::after {
+	content:'';
+	display: block;
+	width: 80px;
+	height:3px;
+	background-color: #3498db;
+	margin: 1rem auto 0;
+}
+.overview-text {
+	text-align: center;
+	font-size: 1.1rem;
+	color: #666;
+	max-width: 800px;
+	margin: 0 auto;
+}
+.attractions-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+	gap: 2rem;
+	margin-top: 2rem;
+}
+.attraction-card {
+	background-color: white;
+	border-radius: 8px;
+	overflow: hidden;
+	box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+	transition: transform 0.3s, box-shadow 0.3s;
+}
+.attration-card:hover{
+	transform:translateY(-5px);
+	box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+.card-content{
+	padding: 1.5rem;
+}
+.card-content h3{
+	font-size: 1.5rem;
+	margin-bottom: 0.5rem;
+	color: #2c3e50;
+}
+.card-desc{
+	color#666;
+	margin-bottom: 1rem;
+	line-height: 1.5;
+}
+.card-info{
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	font-size: 0.9rem;
+	color: #7f8c8d;
+}
+.food-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+	gap: 2rem;
+	margin-top: 2rem;
+}
+.food-card{
+	background-color: white;
+	border-radius: 8px;
+	overflow:hidden;
+	box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+	transition: transform 0.3s,box-shadow 0.3s;
+}
+.food-card:hover{
+	transform: translateY(-5px);
+	box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+.calligraphy-content{
+	display: flex;
+	gap: 2rem;
+	align-items:center;
+	margin-bottom: 2rem;
+	flex-wrap: wrap;
+}
+.calligraphy-text{
+	flex: 1;
+	min-width: 300px;
+}
+.calligraphy-text p{
+	margin-bottom: 1rem;
+	color: #666;
+	line-height: 1.7;
+}
+.calligraphy-img{
+	flex: 1;
+	min-width: 300px;
+}
+.calligraphy-img img{
+	width: 100%;
+	border-radius: 8px;
+	box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.calligraphy-famous{
+	margin-top:2rem;
+}
+.calligraphy-famous h3{
+	font-size: 1.5rem;
+	margin-bottom: 1rem;
+	color: #2c3e50;
+}
+.famous-list{
+	list-style: none;
+	padding-left: 1rem;
+}
+.famous-list li{
+	margin-bottom:0.5rem;
+	color:#666;
+	position:relative;
+}
+.famous-list li::before{
+	content:'•';
+	color:#3498db;
+	font-weight: bold;
+	position: absolute;
+	left: -1rem;
+}
+.plum-content{
+	display: flex;
+	gap: 2rem;
+	align-items: center;
+	margin-bottom: 2rem;
+	flex-wrap: wrap;
+}
+.plum-img{
+	flex: 1;
+	min-width: 300px;
+}
+.plum-img img {
+	max-width: 100%;
+	max-height: 300px;
+	object-fit: contain;
+	box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.plum-text{
+	flex: 1;
+	min-width: 300px;
+}
+.plum-text p{
+	margin-bottom: 1rem;
+	color:#666;
+	line-height: 1.7;
+}
+.plum-products{
+	margin-top: 2rem;
+}
+.plum-products h3{
+	font-size:1.5rem;
+	margin-bottom: 1rem;
+	color: #2c3e50;
+	text-align:center;
+}
+.product-grid{
+	display: grid;
+	grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+	gap: 1.5rem;
+	margin-top: 1rem;
+}
+.product-item{
+	text-align:center;
+	background-color: white;
+	padding: 1rem;
+	border-radius: 8px;
+	box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+	transition: transform 0.3s;
+}
+.product-item:hover{
+	transform:translateY(-5px);
+}
+.prosuct-item img{
+	width:150px;
+	height:150px;
+	object-fit:cover;
+	border-radius: 50%;
+	margin-bottom: 1rem;
+}
+.product-item h4{
+	color: #2c3e50;
+	font-size: 1.1rem;
+}
+.footer{
+	background-color:#2c3e50;
+	color:white;
+	text-align:center;
+	padding: 2rem 0;
+	margin-top: 2rem;
+}
+@media (max-width: 768px){
+	.nav-links {
+		display: none;
+	}
+	.hreo-content h2{
+		font-size: 2rem;
+	}
+	.hreo-content p{
+		font-size: 1.2rem;
+	}
+	.section-title {
+		font-size: 2rem;
+	}
+	.attractions-grid, .food-grid{
+		grid-template-columns: 1fr;
+	}
+	.calligraphy-cont, .plum-content{
+		flex-direction: column;
+	}
+}
+html{
+	scroll-behavior: smooth;
+}
